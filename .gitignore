@@ -1,0 +1,4 @@
+venv
+.env
+/Class_1/__pycache__/
+/Class_1/.env/
